@@ -6,9 +6,9 @@ $(function() {
         $(this).css("color", "white");
     })
     
-    $('#button1').click(function(){
-        alert('You pressed the first button');
-    })
+    // $('#button1').click(function(){
+    //     alert('You pressed the first button');
+    // })
 
     // $('#second-button').click(function(){
     //     alert('You clicked 2nd button');
@@ -65,9 +65,9 @@ $(function() {
 
 function loadDoc(){
     // GET is gonna get data from server, load gonna load data directly into element, GET not necessarily load
-    $.get("https://jsonplaceholder.typicode.com/posts/1", function(data, status){
-        console.log("Data: " + data.title + "\nStatus:" + status);
-    });
+    // $.get("https://jsonplaceholder.typicode.com/posts/1", function(data, status){
+    //     console.log("Data: " + data.title + "\nStatus:" + status);
+    // });
 
 
     // for POST, the second argument is the data you want to send {name: "", age: ""}
@@ -82,12 +82,12 @@ function loadDoc(){
     // );
 
     // second argument is cb function that will run as soon as you get data
-    // $("#demo").load("https://jsonplaceholder.typicode.com/posts/1", function(responseTxt, statusTxt, xhr){
-    //     if(statusTxt == "success")
-    //         alert("external content loaded successfully");
-    //     if(statusTxt == "error")
-    //         alert("error: " + xhr.status + ": " + xhr.statusText)
-    // })
+    $("#demo").load("https://jsonplaceholder.typicode.com/posts/1", function(responseTxt, statusTxt, xhr){
+        if(statusTxt == "success")
+            alert("external content loaded successfully");
+        if(statusTxt == "error")
+            alert("error: " + xhr.status + ": " + xhr.statusText)
+    })
 
     // var xhttp = new XMLHttpRequest(); // create this object
     // xhttp.onreadystatechange = function(){ // use this property defines the function called, when the ready state changes
